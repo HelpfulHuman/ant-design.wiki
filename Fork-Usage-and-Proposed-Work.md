@@ -4,13 +4,15 @@ Ant Design has tentatively been selected as a supporting-layer for the Helpful U
 
 Luckily this library is relatively flexible in overriding component appearance, as well as behavior as dictated by CSS styling. 
 
+NOTE: BUILDING BIGGER PIECES FROM SMALL PIECES; abstraction
+
 ### Usage
 
 When importing a component for usage, its recommended to manually import the specific component. 
 
 `import Button from 'antd/lib/button';`
 
-Note: On Importing: babel-plugin-import
+NOTE: On Importing: babel-plugin-import
 
 
 ### Styling
@@ -21,4 +23,17 @@ Going with our button example...
 
 `import 'antd/lib/button/style/css';`
 
-This will import the specific styles for the button.
+...will import the specific styles for the button provided by Ant Design.
+
+By default the components will have a set className-space...
+
+`<Button size={'small'} type="primary">Primary</Button>`
+
+looks like...
+
+`<button type="button" class="ant-btn ant-btn-primary ant-btn-sm"><span>Primary</span></button>`
+
+The button's classes are prefixed with `ant-btn`. Also note that the class modifiers are tied to the provided props (this is likely not the case everywhere)
+
+NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
+
