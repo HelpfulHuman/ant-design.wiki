@@ -49,6 +49,23 @@ In order to override the provided styles, you'll want remove the import of the b
 
 Now you can provide your own custom stylesheet to work with. 
 
+`.hh-button {`
+    `color: #fff`
+    `background: green`
+
+    `&.hh-button-primary {`
+        `background: blue`
+    `}`
+
+    `&.hh-button-danger {`
+        `background: red`
+
+    `}`
+    `&:hover {`
+        `background: yellow;`
+    `}`
+`}`
+
 It should also be noted that there may be some underlying default/reset styles applied through the provided stylesheet, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
 
 You can also import all the styles by adding import `'antd/dist/antd.css';` to App.js
