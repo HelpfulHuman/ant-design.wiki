@@ -6,5 +6,19 @@ Luckily this library is relatively flexible in overriding component appearance, 
 
 ### Usage
 
+When importing a component for usage, its recommended to manually import the specific component. 
+
+`import Button from 'antd/lib/button';`
+
+Note: On Importing: babel-plugin-import
 
 
+### Styling
+
+Styling can be accomplished in several ways, depending on whether you wish to build upon the existing styles or start from scratch.
+
+Going with our button example...
+
+`import 'antd/lib/button/style/css';`
+
+This will import the specific styles for the button.
