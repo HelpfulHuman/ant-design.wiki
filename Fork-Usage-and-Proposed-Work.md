@@ -35,7 +35,18 @@ looks like...
 
 The button's classes are prefixed with `ant-btn`. Also note that the class modifiers, in this example, are tied to the provided props (this is likely not the case everywhere) i.e., `type={'primary'}` results in `ant-btn-primary` as modifier applied to the component.
 
+### Styling from Scratch
+In order to override the provided styles, you'll want remove the import of the button's stylesheet. The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one provided...
 
+`<Button prefixCls={'hh-btn'} size={'small'} type="primary">Primary</Button>`
+
+...looks like...
+
+`<button type="button" class="hh-btn hh-btn-primary hh-btn-sm"><span>Primary</span></button>`
+
+Now you can provide your own custom stylesheet to work with. 
+
+It should also be noted that there may be some underlying default/reset styles applied through the provided stylesheet, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
 
 NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
 
