@@ -2,7 +2,7 @@ This document's purpose is to describe the proposed usage of the HelpfulHuman Fo
 
 Ant Design has tentatively been selected as a supporting-layer for the Helpful UI Kit, as it provides a baseline of standard UI components, ready for use. It should be noted that this library provides its own opinion of component implementation and style. And, while this library provides broad coverage for many common components, there may be a need to forgo those opinions and create a custom solution to accomplish developer goals. This could be either stylistically, functionally, or both.
 
-Luckily this library is relatively flexible in overriding component appearance, as well as behavior as dictated by CSS styling. 
+Fortunately, this library is relatively flexible in overriding component appearance, as well as behavior as dictated by CSS styling. 
 
 NOTE: BUILDING BIGGER PIECES FROM SMALL PIECES; abstraction
 
@@ -49,4 +49,24 @@ Now you can provide your own custom stylesheet to work with.
 It should also be noted that there may be some underlying default/reset styles applied through the provided stylesheet, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
 
 NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
+
+## Proposed abstraction
+
+In order for smoother development down the road, it may be advantageous to abstract some of the particulars of the custom styling away. For example...
+
+`
+import Button from 'antd/lib/button';
+
+export default class HHButton extends React.Component {
+
+    ... particulars 
+
+    render() {
+        return <Button prefixCls={'hh-btn'} ...etc >Primary</Button>
+    }
+
+}
+`
+
+Though this is most practical for development of additional/missing components, composed smaller provided pieces.
 
