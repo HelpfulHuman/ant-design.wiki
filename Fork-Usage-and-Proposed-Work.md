@@ -54,8 +54,7 @@ NOTE: Need to document CSS API, includes the details of what class modifiers are
 
 In order for smoother development down the road, it may be advantageous to abstract some of the particulars of the custom styling away. For example...
 
-`
-import Button from 'antd/lib/button';
+`import Button from 'antd/lib/button';
 
 export default class HHButton extends React.Component {
 
@@ -65,8 +64,7 @@ export default class HHButton extends React.Component {
         return <Button prefixCls={'hh-btn'} ...etc >Primary</Button>
     }
 
-}
-`
+}`
 
 Though this is most practical for development of additional/missing components, composed smaller provided pieces.
 
