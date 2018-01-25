@@ -50,8 +50,8 @@ In order to override the provided styles, you'll want remove the import of the b
 Now you can provide your own custom stylesheet to work with. 
 
 `.hh-button {`
-    `color: #fff`
-    `background: green`
+    color: #fff
+    background: green
 
     &.hh-button-primary {
         background: blue
