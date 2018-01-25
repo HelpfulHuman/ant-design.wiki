@@ -4,15 +4,16 @@ Ant Design has tentatively been selected as a supporting-layer for the Helpful U
 
 Fortunately, this library is relatively flexible in overriding component appearance, as well as behavior as dictated by CSS styling. 
 
-NOTE: BUILDING BIGGER PIECES FROM SMALL PIECES; abstraction
 
 ## Usage
 
-When importing a component for usage, its recommended to manually import the specific component. 
+When importing a component for usage, its recommended to manually import the specific component you need. 
 
 `import Button from 'antd/lib/button';`
 
-NOTE: On Importing: babel-plugin-import
+This will improve network performance since it wont import all components, which is possible with...
+
+`import { Button } from 'antd';`
 
 
 ## Styling
@@ -50,8 +51,6 @@ It should also be noted that there may be some underlying default/reset styles a
 
 You can also import all the styles by adding import `'antd/dist/antd.css';` to App.js
 
-NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
-
 ## Proposed abstraction
 
 In order for smoother development down the road, it may be advantageous to abstract some of the particulars of the custom styling away. For example...
@@ -70,5 +69,13 @@ In order for smoother development down the road, it may be advantageous to abstr
 
 Though this is most practical for development of additional/missing components, composed smaller provided pieces.
 
+## Work To Do
 
+### On importing
+NOTE: On Importing: babel-plugin-import
+
+### On Style Api
+NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
+
+### On certain components
 
