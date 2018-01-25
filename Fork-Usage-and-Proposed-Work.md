@@ -6,7 +6,7 @@ Luckily this library is relatively flexible in overriding component appearance, 
 
 NOTE: BUILDING BIGGER PIECES FROM SMALL PIECES; abstraction
 
-### Usage
+## Usage
 
 When importing a component for usage, its recommended to manually import the specific component. 
 
@@ -15,7 +15,7 @@ When importing a component for usage, its recommended to manually import the spe
 NOTE: On Importing: babel-plugin-import
 
 
-### Styling
+## Styling
 
 Styling can be accomplished in several ways, depending on whether you wish to build upon the existing styles or start from scratch.
 
@@ -33,7 +33,9 @@ looks like...
 
 `<button type="button" class="ant-btn ant-btn-primary ant-btn-sm"><span>Primary</span></button>`
 
-The button's classes are prefixed with `ant-btn`. Also note that the class modifiers are tied to the provided props (this is likely not the case everywhere)
+The button's classes are prefixed with `ant-btn`. Also note that the class modifiers, in this example, are tied to the provided props (this is likely not the case everywhere) i.e., `type={'primary'}` results in `ant-btn-primary` as modifier applied to the component.
+
+
 
 NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
 
