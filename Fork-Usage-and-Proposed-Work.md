@@ -36,7 +36,9 @@ looks like...
 
 The button's classes are prefixed with `ant-btn`. Also note that the class modifiers, in this example, are tied to the provided props (this is likely not the case everywhere) i.e., `type={'primary'}` results in `ant-btn-primary` as modifier applied to the component.
 
+
 ### Styling from Scratch
+
 In order to override the provided styles, you'll want remove the import of the button's stylesheet. The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one provided...
 
 `<Button prefixCls={'hh-btn'} size={'small'} type="primary">Primary</Button>`
@@ -50,6 +52,7 @@ Now you can provide your own custom stylesheet to work with.
 It should also be noted that there may be some underlying default/reset styles applied through the provided stylesheet, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
 
 You can also import all the styles by adding import `'antd/dist/antd.css';` to App.js
+
 
 ## Proposed abstraction
 
@@ -71,11 +74,29 @@ Though this is most practical for development of additional/missing components, 
 
 ## Work To Do
 
-### On importing
-NOTE: On Importing: babel-plugin-import
+Using this library wont be without some additional work, in documentation, as well as possible component refactoring (larger more intricate components).
 
-### On Style Api
-NOTE: Need to document CSS API, includes the details of what class modifiers are exposed by props, and what are not
 
-### On certain components
+### Work on Components
+In testing out more complex components (the provided Carousel component), it was discovered that simply changing the prefix className, and providing custom styles was not enough to get the expected result. This was due to the existence of elements that still possessed the `ant-` prefix that were ignored by the prop, thus they didn't get styled. Likely we will want to modify components like this to have full coverage of applied styles. 
+
+Alternatively, we could just write overriding styles and take into account the remaining prefixes, and abstract the given component away.
+
+We will likely (at some point) need to modify existing components in order to meet cases not provided for. Though this can probably wait until the need arises, but this is another justification for why we want our own fork.
+
+
+### Importing Components
+
+I noted that using the import statement...
+
+`import { Button } from 'antd';`
+
+...results in importing all components. 
+
+This can apparently be avoided by using [babel-plugin-import](https://github.com/ant-design/babel-plugin-import)
+which we can use to convert the above statement to `import Button from 'antd/lib/button';` We will probably want to have this, provided it will allow is to explicitly import multiple components at a time. Will likely need to research its uses to dial it in properly.
+
+
+### Style Api
+Though the prefixed classname can be overridden, the Ant Design documentation does not provide a CSS API, detailing the applied classNames or what component props are tied to applying modifiers therein. We can either leave it up to the developer to pour over the source-code and the provided docs; or, we can document them additionally, which will take time to review the components.
 
