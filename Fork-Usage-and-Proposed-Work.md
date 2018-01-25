@@ -97,6 +97,6 @@ This can apparently be avoided by using [babel-plugin-import](https://github.com
 which we can use to convert the above statement to `import Button from 'antd/lib/button';` We will probably want to have this, provided it will allow is to explicitly import multiple components at a time. Will likely need to research its uses to dial it in properly.
 
 
-### Style Api
+### Style API
 Though the prefixed classname can be overridden, the Ant Design documentation does not provide a CSS API, detailing the applied classNames or what component props are tied to applying modifiers therein. We can either leave it up to the developer to pour over the source-code and the provided docs; or, we can document them additionally, which will take time to review the components.
 
