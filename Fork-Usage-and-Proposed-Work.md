@@ -67,7 +67,7 @@ Now you can provide your own custom stylesheet to work with.
     }
 `}`
 
-It should also be noted that there may be some underlying default/reset styles applied through the provided stylesheet, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
+It should also be noted that there may be some underlying default/reset styles applied through the stylesheets provided by Antd, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
 
 You can also import all the styles by adding import `'antd/dist/antd.css';` to App.js
 
