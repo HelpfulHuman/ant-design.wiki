@@ -102,9 +102,9 @@ In testing out more complex components (the provided Carousel component), it was
 
 Alternatively, we could just write overriding styles and take into account the remaining prefixes, and abstract the given component away.
 
-We may (at some point) need to modify existing components in order to meet cases not provided for. Though this can probably wait until the need arises, but this is another justification for why we want our own fork.
+- We may (at some point) need to modify existing components in order to meet cases not provided for. Though this can probably wait until the need arises, but this is another justification for why we want our own fork.
 
-In our fork, we should consider removing any unneeded or undesired dependencies/components. These could be dependencies that add extra bloat to the package, but are not necessary to accomplish the goal of component elements/kit. Or (and this will need testing and usage) in cases where any components are lacking in stability or usefulness.
+- In our fork, we should consider removing any unneeded or undesired dependencies/components. These could be dependencies that add extra bloat to the package, but are not necessary to accomplish the goal of component elements/kit. Or (and this will need testing and usage) in cases where any components are lacking in stability or usefulness.
 
 ### Importing Components
 
