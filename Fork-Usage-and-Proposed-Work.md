@@ -100,7 +100,7 @@ This modified library will need to be in its own npm package so that we can easi
 ### Work on Components
 - In testing out more complex components (the provided Carousel component), it was discovered that simply changing the prefix className, and providing custom styles was not enough to get the expected result. This was due to the existence of elements that still possessed the `ant-` prefix that were ignored by the prop, thus they didn't get styled. Or, the provided classname was applied following the default classname prefix (which can easily be ignored by not importing the default stylesheets). Likely we will want to modify components like this to have full coverage of applied styles. 
 
-- - Alternatively, we could just write overriding styles and take into account the remaining prefixes, and abstract the given component away.
+  - Alternatively, we could just write overriding styles and take into account the remaining prefixes, and abstract the given component away.
 
 - We may (at some point) need to modify existing components in order to meet cases not provided for. Though this can probably wait until the need arises, but this is another justification for why we want our own fork.
 
