@@ -115,7 +115,7 @@ I noted that using the import statement...
 ...results in importing all components. 
 
 This can apparently be avoided by using [babel-plugin-import](https://github.com/ant-design/babel-plugin-import)
-which we can use to convert the above statement to `import Button from 'antd/lib/button';` We will probably want to have this, provided it will allow is to explicitly import multiple components at a time. Will likely need to research its uses to dial it in properly.
+which we can use to convert the above statement to `import { Button } from 'antd/lib/button';` We will probably want to have this, provided it will allow us to explicitly import multiple components at a time. Or, we can alter the code in our fork to behave as we expect it.
 
 
 ### Style API
