@@ -88,7 +88,7 @@ In order for smoother development down the road, it may be advantageous to abstr
 
 `}`
 
-Though this is most practical for development of additional/missing components, composed smaller provided pieces.
+However, this is most practical for development of additional/missing/veryCustom components, composed of smaller provided pieces.
 
 ## Work To Do
 
