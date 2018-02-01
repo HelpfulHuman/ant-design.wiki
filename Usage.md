@@ -34,7 +34,9 @@ The button's classes are prefixed with `ant-btn`. Also note that the class modif
 
 ### Styling from Scratch using the `prefixCls` property
 
-In order to override the provided styles, you'll want to ignore importing of the button's stylesheet. The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one provided...
+In order to override the provided styles, you'll need to forego importing of the button's stylesheet.
+
+The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one you wish to provide...
 
 `<Button prefixCls={'hh-btn'} size={'small'} type="primary">Primary</Button>`
 
@@ -42,7 +44,7 @@ In order to override the provided styles, you'll want to ignore importing of the
 
 `<button type="button" class="hh-btn hh-btn-primary hh-btn-sm"><span>Primary</span></button>`
 
-Now you can provide your own custom stylesheet to work with. 
+Now you can create your own custom stylesheet to work with. 
 
 `.hh-button {`
 
