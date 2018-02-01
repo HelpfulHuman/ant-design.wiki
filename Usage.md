@@ -32,7 +32,7 @@ looks like...
 The button's classes are prefixed with `ant-btn`. Also note that the class modifiers in this example. They are tied to the provided props. For instance, `type={'primary'}` results in `ant-btn-primary` as a modifier applied to the component.
 
 
-### Styling from Scratch
+### Styling from Scratch using the prefixCls property
 
 In order to override the provided styles, you'll want to ignore importing of the button's stylesheet. The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one provided...
 
