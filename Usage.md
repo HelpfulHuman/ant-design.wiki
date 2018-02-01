@@ -1,3 +1,5 @@
+## Importing Components
+
 When importing a component for usage, its recommended to manually import the specific component you need. 
 
 `import Button from 'antd/lib/button';`
