@@ -15,9 +15,11 @@ Going with our button example...
 
 `import 'antd/lib/button/style/css';`
 
-...will import the specific styles for the button provided by Ant Design.
+...will import the specific styles for the button provided by Ant Design. 
 
 By default the components will have a set className-space...
+
+For example: 
 
 `<Button size={'small'} type="primary">Primary</Button>`
 
@@ -25,12 +27,12 @@ looks like...
 
 `<button type="button" class="ant-btn ant-btn-primary ant-btn-sm"><span>Primary</span></button>`
 
-The button's classes are prefixed with `ant-btn`. Also note that the class modifiers, in this example, are tied to the provided props (this is likely not the case everywhere) i.e., `type={'primary'}` results in `ant-btn-primary` as modifier applied to the component.
+The button's classes are prefixed with `ant-btn`. Also note that the class modifiers in this example. They are tied to the provided props. For instance, `type={'primary'}` results in `ant-btn-primary` as a modifier applied to the component.
 
 
 ### Styling from Scratch
 
-In order to override the provided styles, you'll want remove the import of the button's stylesheet. The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one provided...
+In order to override the provided styles, you'll want to ignore importing of the button's stylesheet. The component can then be provided with the `prefixCls` property. This will replace the default className prefix with the one provided...
 
 `<Button prefixCls={'hh-btn'} size={'small'} type="primary">Primary</Button>`
 
@@ -60,7 +62,7 @@ Now you can provide your own custom stylesheet to work with.
 
 It should also be noted that there may be some underlying default/reset styles applied through the stylesheets provided by Antd, which you could preserve by leaving the style sheet included and just working within your provided class name-space.
 
-You can also import all the styles by adding import `'antd/dist/antd.css';` to App.js
+You can also import all the styles by adding `import 'antd/dist/antd.css';` to App.js
 
 
 ## Proposed abstraction
