@@ -27,7 +27,9 @@ For example:
 
 looks like...
 
-`<button type="button" class="ant-btn ant-btn-primary ant-btn-sm"><span>Primary</span></button>`
+`<button type="button" class="ant-btn ant-btn-primary ant-btn-sm">
+   <span>Primary</span>
+ </button>`
 
 The button's classes are prefixed with `ant-btn`. Also note that the class modifiers in this example. They are tied to the provided props. For instance, `type={'primary'}` results in `ant-btn-primary` as a modifier applied to the component.
 
