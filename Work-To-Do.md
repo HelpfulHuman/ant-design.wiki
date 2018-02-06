@@ -9,4 +9,4 @@ This modified library will need to be in its own npm package so that we can easi
 
 ### [Refactor/Rebuild Components](https://github.com/HelpfulHuman/ant-design/wiki/Rebuild-Refactor-Components)
 
-### HH Boilerplate Style-guide
+### HH Boilerplate Style-Guide
