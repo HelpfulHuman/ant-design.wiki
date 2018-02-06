@@ -1,5 +1,3 @@
-## Work To Do
-
 Using this library wont be without some additional work, in documentation, as well as possible component refactoring (larger more intricate components).
 
 ### Package Management
