@@ -1,0 +1,5 @@
+The following components have sub-optimal implementations that should be modified or rebuilt.
+
+#### Modal
+
+#### Carousel
