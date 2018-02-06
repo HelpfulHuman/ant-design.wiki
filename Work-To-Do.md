@@ -7,6 +7,6 @@ This modified library will need to be in its own npm package so that we can easi
 
 ### [Build Missing Components](https://github.com/HelpfulHuman/ant-design/wiki/Missing-Components)
 
-### [Refactor/Rebuild](https://github.com/HelpfulHuman/ant-design/wiki/Rebuild-Refactor-Components)
+### [Refactor/Rebuild Components](https://github.com/HelpfulHuman/ant-design/wiki/Rebuild-Refactor-Components)
 
 ### HH Boilerplate Style-guide
